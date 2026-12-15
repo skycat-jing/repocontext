@@ -29,4 +29,4 @@ def sanitize_content(content: str) -> Tuple[str, int]:
         if matches > 0:
             redacted_count += matches
             sanitized = re.sub(pattern, replacement, sanitized)
-            return sanitized, redacted_count
+    return sanitized, redacted_count
